@@ -1,0 +1,37 @@
+# ONLINE GALLERY — Proprietary Software by Memorable × AK33Studios
+# Copyright (c) 2026 Memorable × AK33Studios. All Rights Reserved.
+
+Options -Indexes
+
+<IfModule mod_headers.c>
+    Header always set X-Content-Type-Options "nosniff"
+    Header always set X-Frame-Options "SAMEORIGIN"
+    Header always set Referrer-Policy "strict-origin-when-cross-origin"
+    Header always set Permissions-Policy "geolocation=(), microphone=(), camera=()"
+</IfModule>
+
+# Block access to sensitive file extensions
+<FilesMatch "\.(sql|lock|log|bak|env|ini|sh|md|txt)$">
+    <IfModule mod_authz_core.c>
+        Require all denied
+    </IfModule>
+    <IfModule !mod_authz_core.c>
+        Order allow,deny
+        Deny from all
+    </IfModule>
+</FilesMatch>
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # Block direct HTTP access to protected directories even if sub-.htaccess is ignored
+    RewriteRule ^private_storage/ - [F,L]
+    RewriteRule ^config/ - [F,L]
+    RewriteRule ^database/ - [F,L]
+    RewriteRule ^includes/ - [F,L]
+
+    # Clean share URLs: /share/<token> (works on domain root or subfolder)
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteRule ^share/([A-Za-z0-9_-]+)/?$ share/index.php?token=$1 [L,QSA]
+</IfModule>

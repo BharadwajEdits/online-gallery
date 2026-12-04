@@ -1,0 +1,6 @@
+ONLINE GALLERY v1.0.0 — Free to Use (MIT License)
+Credits: memorables, AK33Studios & BB's Editz
+YouTube: https://www.youtube.com/@bbseditz
+Testing Notice: All security systems are working, but this v1 build is for testing
+only (not for official use). Use at your own risk — images can be leaked and we are
+not responsible.

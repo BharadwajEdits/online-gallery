@@ -1,0 +1,20 @@
+# Do not commit runtime secrets, installer locks, uploaded user media, or release zips
+htdocs/config/installed.lock
+htdocs/private_storage/originals/*
+!htdocs/private_storage/originals/.htaccess
+htdocs/private_storage/thumbnails/*
+!htdocs/private_storage/thumbnails/.htaccess
+htdocs/private_storage/temp/*
+!htdocs/private_storage/temp/.htaccess
+htdocs/private_storage/branding/*
+!htdocs/private_storage/branding/.htaccess
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+*.bak
+*.zip
+.vscode/
+.idea/

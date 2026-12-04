@@ -1,0 +1,21 @@
+ONLINE GALLERY (v1.0.0) — CREDITS, LICENSE & TESTING NOTICE
+============================================================
+
+Product Name: ONLINE GALLERY
+Version: v1.0.0 (Testing Release)
+Credits: memorables, AK33Studios & BB's Editz
+YouTube: https://www.youtube.com/@bbseditz
+License: Free to Use (MIT License — see LICENSE.txt)
+
+Copyright (c) 2026 memorables, AK33Studios & BB's Editz.
+
+ATTRIBUTION:
+  ONLINE GALLERY
+  Credits: memorables, AK33Studios & BB's Editz
+  YouTube: https://www.youtube.com/@bbseditz
+
+TESTING & SECURITY NOTICE:
+All security systems are implemented and working in this build. However, this v1
+release is intended for testing purposes only and is NOT for official/production
+use. Use this version at your own risk — images could potentially be leaked and
+memorables, AK33Studios & BB's Editz are not responsible for any leaks or loss.
